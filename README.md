@@ -3,8 +3,9 @@
 A Forth written for the Super Nintendo's 65C816! Created as a part of [SNESDEV
 2025](https://itch.io/jam/snesdev-2025).
 
-For an example game created with snes-forth, check out [Super
-Sokonyan](https://github.com/Acedio/super-sokonyan).
+I've created a couple of games with snes-forth:
+ - [Pickle Porter](https://github.com/Acedio/pikuru), for SNESDEV 2026
+ - [Super Sokonyan](https://github.com/Acedio/super-sokonyan) for SNESDEV 2025
 
 ## Implementation
 
