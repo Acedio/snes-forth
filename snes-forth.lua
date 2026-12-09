@@ -1590,6 +1590,7 @@ addNative{name="F@", label="_FAR_FETCH", runtime=function()
   dataStack:push(dataspace:getWord(addr))
   rts()
 end,
+-- TODO: Does this even work?? Needs tests.
 asm=function() return [[
   inx ; Reduce stack size by one byte.
   txa
